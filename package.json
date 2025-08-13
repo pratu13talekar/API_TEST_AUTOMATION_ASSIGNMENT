@@ -1,0 +1,21 @@
+{
+  "name": "api-project",
+  "version": "1.0.0",
+  "description": "Node.js API project with Mocha, Chai, and Supertest tests",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "mocha --recursive --exit --timeout 5000"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "chai": "^4.3.0",
+    "mocha": "^10.0.0",
+    "supertest": "^6.3.0"
+  },
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
